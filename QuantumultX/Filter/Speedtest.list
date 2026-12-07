@@ -1,7 +1,11 @@
-# Speedtest
+# Fast
+HOST-SUFFIX,fast.com,Speedtest
+
+# Speedtest by Ookla
 USER-AGENT,SpeedTest*,Speedtest
 HOST-KEYWORD,speedtest,Speedtest
 HOST-SUFFIX,ooklaserver.net,Speedtest
+HOST-SUFFIX,speed.dler.io,Speedtest
 
-# Fast
-HOST-SUFFIX,fast.com,Speedtest
+# Speed Test by Cloudflare
+HOST-SUFFIX,speed.cloudflare.com,Speedtest
